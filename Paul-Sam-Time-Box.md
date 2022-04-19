@@ -6,7 +6,9 @@ Due to how half of our group has split from us and is now focusing on CB, we hav
 ## GOALS
 
 - [ ] Deployment
-= [ ] 
+- [ ] Database
+- [ ] Frontend
+- [ ] New Sponsor
 
 
 
