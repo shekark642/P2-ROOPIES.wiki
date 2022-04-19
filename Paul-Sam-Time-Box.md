@@ -5,25 +5,25 @@ Due to how half of our group has split from us and is now focusing on CB, we hav
 
 ### Plans for Week 1
 
-#### 4/18
+#### 4/18 Brainstorm New Project
 
-#### 4/19
+#### 4/19 Provide Wikiframes for how we want our websites to look like
 
-#### 4/20
+#### 4/20 Finish wikiframes
 
-#### 4/21
+#### 4/21 Code Code Code
 
-#### 4/22
+#### 4/22 Code Code Code
 
 ### Plans for Week 2
 
-#### 4/25
+#### 4/25 Have database complete
 
-#### 4/26
+#### 4/26 Frontend
 
-#### 4/27
+#### 4/27 Frontend
 
-#### 4/28
+#### 4/28 Deployment
 
-#### 4/29
+#### 4/29 Complete
 
