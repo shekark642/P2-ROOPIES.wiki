@@ -12,25 +12,28 @@ This is our plan over the course of the next 2 weeks
 
 ## Plans for Week 1
 
-#### 4/18 Brainstorm New Project
+#### 5/16 Brainstorm New Project
 
-#### 4/19 Provide Wikiframes for how we want our websites to look like
+#### 5/17 Provide Wikiframes for how we want our websites to look like
 
-#### 4/20 Finish wikiframes
+#### 5/18 Finish wikiframes
 
-#### 4/21 Code Code Code
+#### 5/19 Code Code Code
 
-#### 4/22 Code Code Code + Get NFTs done
+#### 5/20 Code Code Code + Get NFTs done
 
 ## Plans for Week 2
 
-#### 4/25 Have database complete
+#### 5/23 Have database complete
 
-#### 4/26 Frontend + about us page completed
+#### 5/24 Frontend + about us page completed
 
-#### 4/27 Frontend
+#### 5/25 Frontend
 
-#### 4/28 Deployment
+#### 5/26 Deployment
 
-#### 4/29 Complete
+#### 5/27 Complete
+
+
+### 6/2 N@M 
 
